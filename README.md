@@ -16,3 +16,4 @@ Related project: [Forest Fire FWI Prediction](https://github.com/vishwakarmaaman
 ## Tech
 
 Python, Pandas, NumPy, Scikit-learn, Jupyter
+| class 5 logistic regression | Logistic regression implementation |
